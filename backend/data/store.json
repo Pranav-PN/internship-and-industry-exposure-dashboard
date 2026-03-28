@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "nextId": 21,
+    "lastSavedAt": "2026-03-28T09:17:28.657Z"
+  },
+  "users": [
+    {
+      "_id": "user_demo",
+      "name": "Demo Student",
+      "email": "demo@interninsight.dev",
+      "password": "$2a$10$3wZrJ9M6v57uQfR7mM4zYu6SuN7nL3n1NL0m4P7Y8hR6QBoN0WfVi",
+      "role": "student",
+      "department": "Computer Science",
+      "year": "3rd Year",
+      "bio": "I like building thoughtful student products and testing ideas quickly.",
+      "linkedIn": "",
+      "internshipStatus": "searching",
+      "badges": [
+        "first_review"
+      ],
+      "createdAt": "2026-03-28T00:00:00.000Z",
+      "updatedAt": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "_id": "user_20",
+      "name": "Pranavpn2006",
+      "email": "pranavpn2006@gmail.com",
+      "password": "inknlj",
+      "role": "student",
+      "department": "Exploring",
+      "year": "Open Viewer",
+      "bio": "",
+      "linkedIn": "",
+      "internshipStatus": "searching",
+      "badges": [],
+      "createdAt": "2026-03-28T09:14:51.399Z",
+      "updatedAt": "2026-03-28T09:14:51.400Z"
+    }
+  ],
+  "reviews": [
+    {
+      "_id": "undefined_1",
+      "user": "user_20",
+      "userName": "Pranavpn2006",
+      "userDept": "Exploring",
+      "company": "IBM",
+      "sector": "Technology",
+      "type": "Paid",
+      "stipend": 0,
+      "duration": "2 months",
+      "rating": 5,
+      "title": "IBM internship",
+      "body": "best company to go for internships",
+      "pros": [],
+      "cons": [],
+      "wouldRecommend": true,
+      "likes": [],
+      "isApproved": true,
+      "createdAt": "2026-03-28T09:15:47.085Z",
+      "updatedAt": "2026-03-28T09:17:13.914Z"
+    },
+    {
+      "_id": "review_1",
+      "user": "user_demo",
+      "userName": "Demo Student",
+      "userDept": "Computer Science",
+      "company": "Google",
+      "sector": "Technology",
+      "type": "Paid",
+      "stipend": 60000,
+      "duration": "2 months",
+      "rating": 5,
+      "title": "Strong mentorship and real product exposure",
+      "body": "The best part was how clearly the team explained tradeoffs. I was trusted with real work and got feedback that made me better every week.",
+      "pros": [
+        "High ownership",
+        "Clear mentor support",
+        "Thoughtful reviews"
+      ],
+      "cons": [
+        "Fast pace during launch weeks"
+      ],
+      "wouldRecommend": true,
+      "likes": [],
+      "isApproved": true,
+      "createdAt": "2026-03-28T00:00:00.000Z",
+      "updatedAt": "2026-03-28T00:00:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "_id": "undefined_1",
+      "user": "user_20",
+      "userName": "Pranavpn2006",
+      "reviewId": "review_1",
+      "storyId": null,
+      "body": "not that good",
+      "likes": [],
+      "parentComment": null,
+      "replies": [],
+      "createdAt": "2026-03-28T09:17:28.657Z",
+      "updatedAt": "2026-03-28T09:17:28.657Z"
+    },
+    {
+      "_id": "comment_1",
+      "user": "user_demo",
+      "userName": "Demo Student",
+      "reviewId": "review_1",
+      "storyId": null,
+      "body": "This one felt very accurate to what I heard from seniors too.",
+      "likes": [],
+      "parentComment": null,
+      "replies": [],
+      "createdAt": "2026-03-28T00:00:00.000Z",
+      "updatedAt": "2026-03-28T00:00:00.000Z"
+    }
+  ],
+  "applications": [
+    {
+      "_id": "application_1",
+      "user": "user_demo",
+      "company": "Notion",
+      "role": "Product Intern",
+      "sector": "Technology",
+      "status": "interviewing",
+      "stipend": 45000,
+      "type": "Paid",
+      "priority": "high",
+      "notes": "Strong fit for product sense and writing-heavy work.",
+      "createdAt": "2026-03-28T00:00:00.000Z",
+      "updatedAt": "2026-03-28T00:00:00.000Z"
+    }
+  ],
+  "talentProfiles": [
+    {
+      "_id": "talent_1",
+      "user": "user_demo",
+      "name": "Demo Student",
+      "department": "Computer Science",
+      "preferredRole": "Product or analytics intern",
+      "location": "Bangalore / remote",
+      "portfolio": "https://example.com/demo-student",
+      "pitch": "I enjoy product thinking, clear writing, and translating messy user feedback into useful decisions.",
+      "skills": [
+        "Product thinking",
+        "SQL",
+        "Research",
+        "Communication"
+      ],
+      "createdAt": "2026-03-28T00:00:00.000Z",
+      "updatedAt": "2026-03-28T00:00:00.000Z"
+    }
+  ]
+}
